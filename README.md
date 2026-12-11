@@ -7,7 +7,7 @@
 
 The beta channel for [Barberfish](https://github.com/jpweytjens/barberfish), data field enhancements for the Hammerhead Karoo.
 
-Releases here are beta builds. They carry new features before those reach a stable release, and they are less tested: expect rough edges, and now and then something broken. If you just want Barberfish, the blue stable badge above takes you to the regular release.
+Every beta and every stable release ships here. Betas carry new features before they reach a stable release, and they are less tested: expect rough edges, and now and then something broken. When a stable release comes out, it lands here too, so you are never left on an old beta. If you just want Barberfish, the blue stable badge above takes you to the regular release.
 
 ## Install
 
@@ -23,10 +23,9 @@ You only sideload once. A beta is the same app as Barberfish, so it replaces you
 
 ### Going back to stable
 
-Android refuses to replace an app with an older version, so the current stable release won't install over a beta. Two ways back:
+Once you sideload a beta, the Karoo offers you both betas and stable releases from here. To get stable releases only, leave the beta channel: uninstall Barberfish, then grab the blue stable button above and sideload that APK the same way you installed the beta. This resets your Barberfish settings.
 
-- Wait. When the features you are testing ship, the stable release lands here as the final update of the cycle and moves you back to the stable channel.
-- Uninstall Barberfish, then grab the blue stable button above and sideload that APK the same way you installed the beta. This resets your Barberfish settings.
+Android refuses to replace an app with an older version, which is why the stable APK won't install over a beta without the uninstall.
 
 ## What's in a beta
 
