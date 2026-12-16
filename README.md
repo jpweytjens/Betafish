@@ -1,37 +1,43 @@
-# Betafish
+<div align="center">
 
-[![Beta](https://img.shields.io/github/v/release/jpweytjens/Betafish?label=beta&color=orange)](https://github.com/jpweytjens/Betafish/releases/latest)
-[![Stable](https://img.shields.io/github/v/release/jpweytjens/barberfish?label=stable)](https://github.com/jpweytjens/barberfish/releases/latest)
+<picture><source media="(prefers-color-scheme: dark)" srcset="betafish_night.png"><img src="betafish.png" width="100" alt="Betafish"></picture>
 
-<img src="betafish.png" align="left" width="120" alt="Betafish">
+### Betafish
 
-The beta channel for [Barberfish](https://github.com/jpweytjens/barberfish), data field enhancements for the Hammerhead Karoo.
+*The beta channel for [Barberfish](https://github.com/jpweytjens/barberfish).*
 
-Releases here are beta builds. They carry new features before those reach a stable release, and they are less tested: expect rough edges, and now and then something broken. If you just want Barberfish, the blue stable badge above takes you to the regular release.
+<p><img src="https://raw.githubusercontent.com/jpweytjens/barberfish/master/docs/divider.png" width="100%" height="1" alt=""></p>
 
-## Install
+<div align="justify">
 
-[![Download beta](https://img.shields.io/badge/beta-barberfish.apk-orange?logo=android&logoColor=white)](https://github.com/jpweytjens/Betafish/releases/latest/download/barberfish.apk)
-[![Download stable](https://img.shields.io/badge/stable-barberfish.apk-007ec6?logo=android&logoColor=white)](https://github.com/jpweytjens/barberfish/releases/latest/download/barberfish.apk)
+New Barberfish features for the Hammerhead Karoo, before they reach a stable release. Betas are less tested, so expect rough edges. See [everything Barberfish adds](https://barber.fish/features/) and [how to install it](https://barber.fish/install/) on barber.fish.
 
-1. On your phone, tap the orange beta button above.
-2. Sideload the APK:
-   * Karoo 3: share it to the Hammerhead companion app, following [Hammerhead's sideloading instructions](https://support.hammerhead.io/hc/en-us/articles/31576497036827-Karoo-Extension-Sideloading).
-   * Karoo 2: install from a computer following [DC Rainmaker's instructions](https://www.dcrainmaker.com/2021/02/how-to-sideload-android-apps-on-your-hammerhead-karoo-1-karoo-2.html).
+</div>
 
-You only sideload once. A beta is the same app as Barberfish, so it replaces your stable install and your fields, HUD and settings carry over. From then on new betas show up as regular updates in the Karoo's extension manager. Stable users never see beta updates; you only join the channel by sideloading a build from here.
+<p>
+  <a href="https://barber.fish"><img src="https://raw.githubusercontent.com/jpweytjens/barberfish/master/docs/buttons/site.png" height="34" alt="Visit barber.fish"></a>
+  <a href="https://github.com/jpweytjens/Betafish/releases/latest/download/barberfish.apk"><img src="https://raw.githubusercontent.com/jpweytjens/barberfish/master/docs/buttons/download.png" height="34" alt="Download the Betafish APK"></a>
+</p>
 
-### Going back to stable
+<table>
+  <tr>
+    <td align="center"><a href="https://barber.fish/gallery/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpweytjens/barberfish/master/docs/screenshots/hud_sparkline_night.jpg"><img src="https://raw.githubusercontent.com/jpweytjens/barberfish/master/docs/screenshots/hud_sparkline_day.jpg" width="260" alt="Map page with a 3-column HUD, the elevation profile, and the route drawn as a grade-colored band with chevrons up the Molenberg"></picture></a></td>
+    <td align="center"><a href="https://barber.fish/gallery/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpweytjens/barberfish/master/docs/screenshots/barberfish_fields_night.jpg"><img src="https://raw.githubusercontent.com/jpweytjens/barberfish/master/docs/screenshots/barberfish_fields_day.jpg" width="260" alt="Data page with a 3-column HUD, the elevation profile on a rolling descent, grade, elapsed time, both average speeds, route overview, and ride remaining"></picture></a></td>
+  </tr>
+</table>
 
-Android refuses to replace an app with an older version, so the current stable release won't install over a beta. Two ways back:
+</div>
 
-- Wait. When the features you are testing ship, the stable release lands here as the final update of the cycle and moves you back to the stable channel.
-- Uninstall Barberfish, then grab the blue stable button above and sideload that APK the same way you installed the beta. This resets your Barberfish settings.
+## The beta channel
 
-## What's in a beta
+Install Betafish once, and every later release arrives as an update on the Karoo: each beta, and each stable release too. It replaces Barberfish and keeps your fields, HUD and settings. The [changelog](CHANGELOG.md) lists what each beta changed.
 
-The [changelog](CHANGELOG.md) covers the whole beta cycle: what 4.0 adds over the stable release, and what each beta changed since the one before it. A release page carries only its own section, and the Karoo shows a short version of that with each update. What has shipped stable is tracked in the main repo's [changelog](https://github.com/jpweytjens/barberfish/blob/master/CHANGELOG.md).
+To leave the channel, install the [stable APK](https://github.com/jpweytjens/barberfish/releases/latest/download/barberfish.apk). While you are on a stable release, it installs over Betafish and keeps your settings. While you are on a beta newer than it, uninstall first, which resets them.
 
 ## Feedback
 
-Found something broken in a beta? [Open an issue](https://github.com/jpweytjens/Betafish/issues/new/choose) and mention the beta version and your Karoo model. Feature requests and stable-release bugs belong on the [main repo](https://github.com/jpweytjens/barberfish/issues).
+Found something broken in a beta? [Open an issue](https://github.com/jpweytjens/Betafish/issues/new/choose) with the beta version and your Karoo model. Feature requests and bugs in a stable release belong in the [Barberfish issues](https://github.com/jpweytjens/barberfish/issues).
+
+## License
+
+Betafish is Barberfish under another name, with the same [license and trademark notices](https://github.com/jpweytjens/barberfish#license).
